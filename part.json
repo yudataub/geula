@@ -1,0 +1,21 @@
+{
+ "slug": "geula",
+ "url": "https://www.kol-toda.co.il/geula/",
+ "repo": "yudataub/geula",
+ "title": "geula",
+ "counts": {},
+ "pages": [
+  {
+   "path": "kol-tzofayich-a.html",
+   "title": "קול צופיך: התגשמות נבואות הגאולה בימינו",
+   "description": "חלק ראשון במדור הגאולה, על התגשמות נבואות הגאולה בימינו – קול צופיך א׳"
+  },
+  {
+   "path": "kol-tzofayich-b.html",
+   "title": "קול צופיך ב: סיום הגלות",
+   "description": "חלק שני במדור הגאולה, העוסק בסיום הגלות – קול צופיך ב׳, המשך לחלק הראשון"
+  }
+ ],
+ "n_pages": 2,
+ "lastmod": "2026-12-03"
+}
